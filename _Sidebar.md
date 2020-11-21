@@ -7,7 +7,7 @@
 * **[Commands](https://github.com/momoservertw/LotteryPlus/wiki/Commands)**
 * **[Permissions](https://github.com/momoservertw/LotteryPlus/wiki/Permissions)**
 
-## **Feature**
+## **Features**
 * **[Lottery](https://github.com/momoservertw/LotteryPlus/wiki/Lottery)**
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)**
