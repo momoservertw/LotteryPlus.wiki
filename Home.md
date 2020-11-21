@@ -1,14 +1,23 @@
-## **Contents**
-* **[Home](https://github.com/momoservertw/LotteryPlus/wiki)**
-## **Setup**
-* **[Installation](https://github.com/momoservertw/LotteryPlus/wiki/Installation)**
-* **[Dependence​](https://github.com/momoservertw/LotteryPlus/wiki/Dependence)**
-* **[Configuration](https://github.com/momoservertw/LotteryPlus/wiki/Configuration)**
-* **[Commands](https://github.com/momoservertw/LotteryPlus/wiki/Commands)**
-* **[Permissions](https://github.com/momoservertw/LotteryPlus/wiki/Permissions)**
+##  Minecraft server plugin
+******
 
-## **Feature**
-* **[Spawn](https://github.com/momoservertw/LotteryPlus/wiki/Spawn)**
-## **Other**
-* **[Custom Commands](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)**
-* **[PlaceHolders](https://github.com/momoservertw/LotteryPlus/wiki/PlaceHolders)**
+![](https://i.imgur.com/0aHKvBT.png)
+
+**Spigot:** [https://www.spigotmc.org/resources/entityplus.70592/](https://www.spigotmc.org/resources/entityplus.70592/)  
+
+**Author:** [Momocraft](https://github.com/momoservertw)
+
+# Features​
+**1. Lottery - Randomly select rewards and set rarity for them.**
+
+**Reward types:**
+- Log
+- Broadcast
+- Message
+- Console command
+- Player command
+- Op command
+- BungeeCord command
+- Custom
+More information: https://github.com/momoservertw/LotteryPlus#Custom-Commands
+***
