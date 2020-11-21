@@ -1,0 +1,22 @@
+**Index:**  
+* **[Lottery](https://github.com/momoservertw/EntityPlus/wiki/Lottery)**
+***
+```
+Config-Version: 1
+Debugging: false
+Check-Updates: true
+```
+* **Config-Version** - The configuration version.
+* **Debugging** - To print the debug messages in console.
+* **Check-Updates** - Check the plugin version and updates when server started. 
+```
+General:
+  Custom-Commands:
+    reward: "message: &6&lReward&c✤ &f%cmd_arg1%"
+    awards: "message: &d✧ &f%cmd_arg1% &d✧"
+    cgl: "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
+    money: "console: money give %player% %cmd_arg1%"
+```
+* **Custom-Commands** - To send frequently used commands with placeholders.
+` - "custom: congratulate, Lottery ticket, Jackpot, $10,000"`
+***
