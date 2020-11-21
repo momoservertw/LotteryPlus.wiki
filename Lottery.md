@@ -1,6 +1,6 @@
-Randomly select rewards and set rarity for them.
+Randomly select rewards and set rarity for them.  
 Recommend use with [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12661/) to create one use item.  
-Or using with menu plugins like ChestCommands or BossShop.
+Or using with menu plugins like ChestCommands or BossShop.  
 
 ***
 **Index:**  
