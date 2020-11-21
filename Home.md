@@ -1,5 +1,5 @@
 ##  Minecraft server plugin
-******
+**Randomly select rewards and set rarity for them. Support PlaceholderAPI**
 ![](https://i.imgur.com/d2Ri9lh.png)
 
 **Spigot:** [https://www.spigotmc.org/resources/entityplus.70592/](https://www.spigotmc.org/resources/lotteryplus.85995/)  
