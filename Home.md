@@ -1,9 +1,8 @@
 ##  Minecraft server plugin
 ******
+![](https://i.imgur.com/d2Ri9lh.png)
 
-![](https://i.imgur.com/jlmsRLp.png)
-
-**Spigot:** [https://www.spigotmc.org/resources/entityplus.70592/](https://www.spigotmc.org/resources/entityplus.70592/)  
+**Spigot:** [https://www.spigotmc.org/resources/entityplus.70592/](https://www.spigotmc.org/resources/lotteryplus.85995/)  
 
 **Author:** [Momocraft](https://github.com/momoservertw)
 
