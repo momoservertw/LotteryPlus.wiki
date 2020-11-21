@@ -16,12 +16,22 @@ When the command has a target.
 | message | Sends message to player. | message: Message |  
 ***
 ## Custom command
-To set the command's title for placeholder %cmd_title%.
-
+To send frequently used commands with placeholders. 
+> PlaceHolders: %cmd_arg1%, %cmd_arg2%, %cmd_arg3%, %cmd_arg4%...
+```
+General:
+  Custom-Commands:
+    reward: "message: &6&lReward&c✤ &f%cmd_arg1%"
+    awards: "message: &d✧ &f%cmd_arg1% &d✧"
+    cgl: "broadcast: &6Congratulate &e%player% &6use &f%cmd_arg1% &8- &6Get the %cmd_arg2% &7<&f%cmd_arg3%&7>"
+    money: "console: money give %player% %cmd_arg1%"
+```
 ```
 Commands:
-  - console:Title1: say hi
-  - player:Title2: msg %player% Player command |  
+  - "custom: reward, Diamond"
+  - "custom: awards, Normal award"
+  - "custom: cgl, Lottery ticket, Jackpot, $10,000"
+  - "custom: money, 1000"
 ```
 
 ***
