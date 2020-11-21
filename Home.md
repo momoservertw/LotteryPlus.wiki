@@ -1,0 +1,14 @@
+## **Contents**
+* **[Home](https://github.com/momoservertw/LotteryPlus/wiki)**
+## **Setup**
+* **[Installation](https://github.com/momoservertw/LotteryPlus/wiki/Installation)**
+* **[Dependence​](https://github.com/momoservertw/LotteryPlus/wiki/Dependence)**
+* **[Configuration](https://github.com/momoservertw/LotteryPlus/wiki/Configuration)**
+* **[Commands](https://github.com/momoservertw/LotteryPlus/wiki/Commands)**
+* **[Permissions](https://github.com/momoservertw/LotteryPlus/wiki/Permissions)**
+
+## **Feature**
+* **[Spawn](https://github.com/momoservertw/LotteryPlus/wiki/Spawn)**
+## **Other**
+* **[Custom Commands](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)**
+* **[PlaceHolders](https://github.com/momoservertw/LotteryPlus/wiki/PlaceHolders)**
