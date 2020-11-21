@@ -33,14 +33,4 @@ Commands:
   - "custom: cgl, Lottery ticket, Jackpot, $10,000"
   - "custom: money, 1000"
 ```
-
-***
-### Example
-```
-Commands:
-  - "log: Log"
-  - "player: msg %player% Player command"
-  - 'console: say Console command'
-  - 'broadcast: Broadcast message'
-```
 ***
