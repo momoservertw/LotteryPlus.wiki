@@ -4,8 +4,22 @@ Or using with menu plugins like ChestCommands or BossShop.
 
 ***
 **Index:**  
+- [Settings](#Settings)
 - [Groups](#Groups)
 - [Examples](#Examples)
+***
+## Settings
+```
+Settings:
+  Log:
+    Enable: true
+    New-File: false
+    To-Zip: true
+```
+* **Log**
+  * **Enable** - Adding lottery succeed log in plugin folder "lotteryLogs".
+  * **New-File** - Creating new file if the modified date is difference.
+  * **To-Zip** - Compressing the older file.
 ***
 ## Groups
 > Command: /lotteryplus lottery GRUOP
