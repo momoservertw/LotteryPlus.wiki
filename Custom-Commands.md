@@ -36,21 +36,29 @@ General:
   Custom-Commands:
     Settings:
       Log:
-        To-Zip: true
+        Default:
+          New-File: true
+          To-Zip: true
         Custom:
-          Path: "plugin//Logs"
+          New-File: false
+          To-Zip: true
+          Path: "plugin//CustomLogs"
           Name: "custom"
 ```
-* **To-Zip** - Compress the older file to zip.
-* **Path** - The custom logs folder path. 
+* **Log**
+  * **Default** - Adding lottery succeed log in plugin folder "lotteryLogs".
+    * **New-File** - Creating new file if the modified date is difference.
+    * **To-Zip** - Compressing the older file.
+  * **Custom** - Adding lottery succeed log in custom folder.
+    * **Path** - The custom logs folder path.
+    * **Name** - The custom logs folder name.
 
 | Path | Depiction | Example |  
 | --- | --- | --- |  
-| plugin | In the plugin folder "Logs". | Path: "plugin//Logs" |  
-| server | In the server folder "Logs". | Path: "server//Logs" |  
-| C://Server | Custom the path. | Path: "C://Server//Logs" |  
+| plugin | In the plugin folder "Logs". | Path: "plugin//CustomLogs" |  
+| server | In the server folder "Logs". | Path: "server//CustomLogs" |  
+| C://Server | Custom the path. | Path: "C://Server//CustomLogs" |  
 
-* **Name** - The custom logs folder name.
 ***
 ## Custom command
 To send frequently used commands with placeholders. 
