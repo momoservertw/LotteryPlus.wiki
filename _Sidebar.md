@@ -11,5 +11,4 @@
 * **[Lottery](https://github.com/momoservertw/LotteryPlus/wiki/Lottery)**
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)**
-* **[Custom Log](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Log)**
 * **[PlaceHolders](https://github.com/momoservertw/LotteryPlus/wiki/PlaceHolders)**
