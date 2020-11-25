@@ -10,27 +10,27 @@ Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placehold
 ## Types
 | Type | Depiction | Example |
 | :---: | --- | --- |  
-| print | Sends the message to console. | print: Print message |  
-| broadcast | Sends the message to all players. | broadcast: Broadcast message |  
-| console | Executes the command by server. | console: say Console command |  
-| bungee | Executes BungeeCord command. | bungee: alert Bungee command |  
-| message | Sends message to player. | message: Message |  
-| player | Executes the player command. | player: msg %player% Player command |  
-| chat | Executes the player | chat: hi |
-| op | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick |  
+| print | Sends the message to console. | - "print: Print message" |  
+| broadcast | Sends the message to all players. | - "broadcast: Broadcast message" |  
+| console | Executes the command by server. |- "console: say Console command" |  
+| bungee | Executes BungeeCord command. | - "bungee: alert Bungee command" |  
+| message | Sends message to player. | - "message: Message" |  
+| player | Executes the player command. | - "player: msg %player% Player command" |  
+| chat | Executes the player | - "chat: hi" |
+| op | Executes the player command as operator. It will bypass that command permission. | - "op: give %player% stick" |  
 ***
 ## Multiple targets  
 If the command can execute for multiple targets.
 
 | Type | Depiction | Example |
 | :---: | --- | --- |  
-| all-COMMAND_TYPE | Executes commands for every target. | all-message: Message |  
+| all-COMMAND_TYPE | Executes commands for every target. | - "all-message: Message" |  
 ***
 ## Log
 | Type | Depiction | Example |
 | :---: | --- | --- |  
 | log | Create log file in the plugin folder "Logs" | log: Log |  
-| log-custom | Create log file based on the setting in config.yml. | log-custom: Log |  
+| log-custom | Create log file based on the setting in config.yml. | - "log-custom: Log" |  
 ```
 General:
   Custom-Commands:
