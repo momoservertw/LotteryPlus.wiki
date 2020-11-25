@@ -7,6 +7,7 @@ Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placehold
 | console | Executes the command by server. | console: say Console command |  
 | bungee | Executes BungeeCord command. | bungee: alert Bungee command |  
 | log | Create log file in the plugin folder "Logs" | log: Log |  
+| log:PATH:NAME:RENAME | Create log file in the plugin folder "Logs" | log:C:\\Server:test:true: Log |  
 ***
 When the command has a target.  
 | Type | Depiction | Example |
