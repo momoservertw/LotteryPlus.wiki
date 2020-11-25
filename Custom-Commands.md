@@ -38,7 +38,7 @@ General:
       Log:
         To-Zip: true
         Custom:
-          Path: "plugin/Logs"
+          Path: "plugin//Logs"
           Name: "custom"
 ```
 * **To-Zip** - Compress the older file to zip.
@@ -46,9 +46,9 @@ General:
 
 | Path | Depiction | Example |  
 | --- | --- | --- |  
-| plugin | In the plugin folder "Logs". | Path: "plugin/Logs" |  
-| server | In the server folder "Logs". | Path: "server/Logs" |  
-| C:/Server | Custom the path. | Path: "C:/Server/Logs" |  
+| plugin | In the plugin folder "Logs". | Path: "plugin//Logs" |  
+| server | In the server folder "Logs". | Path: "server//Logs" |  
+| C://Server | Custom the path. | Path: "C://Server//Logs" |  
 
 * **Name** - The custom logs folder name.
 ***
