@@ -2,18 +2,24 @@ Commands can be executed by following types.
 Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
 | Type | Depiction | Example |
 | --- | --- | --- |
-| log | Sends the message to console. | log: Log |  
+| print | Sends the message to console. | print: Print message |  
 | broadcast | Sends the message to all players. | broadcast: Broadcast message |  
-| console | Executes the command by server. | console: say Console command |
+| console | Executes the command by server. | console: say Console command |  
 | bungee | Executes BungeeCord command. | bungee: alert Bungee command |  
+| log | Create log file in the plugin folder "Logs" | log: Log |  
 ***
-When the command has a target.
+When the command has a target.  
 | Type | Depiction | Example |
 | --- | --- | --- |  
+| message | Sends message to player. | message: Message |  
 | player | Executes the player command. | player: msg %player% Player command |  
 | chat | Executes the player | chat: hi |
 | op | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick |  
-| message | Sends message to player. | message: Message |  
+***
+When the command has multiple targets.  
+| Type | Depiction | Example |
+| --- | --- | --- |  
+| all-COMMAND_TYPE | Executes commands for every target. | all-message: Message |  
 ***
 ## Custom command
 To send frequently used commands with placeholders. 
