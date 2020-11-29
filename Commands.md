@@ -8,9 +8,9 @@
 ＊<>: necessary, []: optional  
 ### `/lotteryplus`
 Displays main command menu.
-### `/lotteryplushelp`
+### `/lotteryplus help`
 To show command menu.
-### `/lotteryplusreload`
+### `/lotteryplus reload`
 Reloads all LotteryPlus configuration files and caches any new data.  
 ### `/lotteryplus version`
 Check the plugin version and updates.
