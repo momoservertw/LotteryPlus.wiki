@@ -6,14 +6,17 @@
 - [/lotteryplus lottery](#lotteryplus-lottery)
 ***
 ＊<>: necessary, []: optional  
-### `/lotteryplus`
+### /lotteryplus | /ltp
 Displays main command menu.
-### `/lotteryplus help`
+### /lotteryplus help
 To show command menu.
-### `/lotteryplus reload`
+### /lotteryplus reload
+`Permission: lotteryplus .command.reload`  
 Reloads all LotteryPlus configuration files and caches any new data.  
-### `/lotteryplus version`
+### /lotteryplus version
+`Permission: lotteryplus .command.reload`  
 Check the plugin version and updates.
-### `/lotteryplus lottery <group> [playerName]`
+### /lotteryplus lottery <group> [playerName]
+`Permission: lotteryplus.command.lottery`  
 Executes lottery feature.
 ***
