@@ -6,6 +6,8 @@ Or using with menu plugins like ChestCommands or BossShop.
 **Index:**  
 - [Settings](#Settings)
 - [Groups](#Groups)
+  - [Chance Group](#Chance-Group)
+  - [Lucky Block](#Lucky-Block)
 - [Examples](#Examples)
 ***
 ## Settings
@@ -60,8 +62,8 @@ Groups:
 * **Normal** - The name of this reward rarity group.
 * **Chance** - The proportion of this reward rarity group. It will sum all rarity group's chance and random choose one of them based on the proportion.
 * **Commands** - Random executed one of command in the list. More information: [Custom Command](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)
-***
-## Chance Group
+
+### Chance Group
 If player has special group chance, he can get the higher chance to get a rare reward.  
 > Permission: lotteryplus.lottery.GROUP  
 ```
@@ -87,9 +89,9 @@ head_random:
 ```
 * **Chance**
   * **0** - 【Necessary】The default group which player doesn't have permission.
-  * **1** - The higher group will be chosen if player has multiple groups.
-***
-## Lucky Block
+  * **1** - The higher group will be chosen if player has multiple groups. `Permission: lotteryplus.lottery.1`
+
+### Lucky Block
  Executing lottery when player break a lucky block. Currently "Custom-Skull" is supported through textures.  
 ```
 lucky_block:
