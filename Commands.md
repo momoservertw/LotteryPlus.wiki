@@ -11,10 +11,10 @@ Displays main command menu.
 ### /lotteryplus help
 To show command menu.
 ### /lotteryplus reload
-`Permission: lotteryplus .command.reload`  
-Reloads all LotteryPlus configuration files and caches any new data.  
+`Permission: lotteryplus.command.reload`  
+Reloads all configuration files and caches any new data.  
 ### /lotteryplus version
-`Permission: lotteryplus .command.reload`  
+`Permission: lotteryplus.command.reload`  
 Check the plugin version and updates.
 ### /lotteryplus lottery <group> [playerName]
 `Permission: lotteryplus.command.lottery`  
