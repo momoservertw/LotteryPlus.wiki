@@ -1,6 +1,6 @@
 **Index:**  
 - [General](#General)
-- [Lottery](https://github.com/momoservertw/EntityPlus/wiki/Lottery)
+- [Lottery](#Lottery)
 ***
 ```
 Config-Version: 1
