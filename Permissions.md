@@ -1,7 +1,3 @@
-**Index:**  
-- [Permissions](#Permissions)
-***
-## Permissions
 Permission node | Description
 --- | ---
 lotteryplus.* | Allow use all plugin feature and bypass any limits.
