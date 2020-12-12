@@ -16,7 +16,7 @@ Reloads all configuration files and caches any new data.
 ### /lotteryplus version
 `Permission: lotteryplus.command.reload`  
 Check the plugin version and updates.
-### /lotteryplus lottery <group> [playerName]
+### /lotteryplus lottery \<group\> [playerName]
 `Permission: lotteryplus.command.lottery`  
 Executes lottery feature.
 ***
