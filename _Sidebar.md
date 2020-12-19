@@ -10,5 +10,5 @@
 ## **Features**
 * **[Lottery](https://github.com/momoservertw/LotteryPlus/wiki/Lottery)**
 ## **Other**
-* **[Custom Commands](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)**
-* **[Placeholders](https://github.com/momoservertw/LotteryPlus/wiki/Placeholders)**
+* **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
+* **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
