@@ -16,7 +16,6 @@ Or using with menu plugins like [ChestCommands](https://dev.bukkit.org/projects/
 Settings:
   Log: true
   Features:
-    Lucky-Block: false
     Priority:
       defualt: 0
       vip: 1
@@ -24,71 +23,58 @@ Settings:
 ```
 * **Log** - Add logs when lottery.
 * **Features**
-  * **Lucky-Block** - Executing lottery when player broke a lucky block.
   * **Priority** - The proportion of different player groups. Permission: `lotteryplus.lottery.group.groupName`
 ***
 ## Groups
 ```
-ticket:
+lucky_ticket:
   Enable: false
-  Groups:
+  Rewards:
     Normal:
       Enable: true
-      Chance: 0.5
+      Chance: 0.8
+      # Support custom commands. More information: https://github.com/momoservertw/CorePlus/wiki/Custom-Commands
+      # Support placeholders. More information: https://github.com/momoservertw/CorePlus/wiki/PlaceHolders
       Commands:
-        - "message: You win iron_ingot x16.{n}console: give %player% iron_ingot 16"
-        - "message: You win gold_inot x16.{n}console: give %player% gold_inot 16"
-        - "message: You win iron_ingot x16.{n}console: money give %player% %random_number%500%"
+        - "message: &eYou win iron_ingot x1 from luck ticket!{n}console: give %player% iron_ingot 1"
+        - "message: &eYou win gold_ingot x1 from luck ticket!{n}console: give %player% gold_ingot 1"
+        - "message: &eYou win some money from luck ticket!{n}console: money give %player% %random_number%100%"
     Rare:
       Enable: true
-      Chance: 0.375
+      Chance: 0.2
       Commands:
-        - "broadcast: %player% win iron_ingot x16.{n}console: give %player% iron_ingot 32"
-        - "broadcast: %player% win gold_inot x16.{n}console: give %player% gold_inot 32"
-        - "broadcast: %player% win iron_ingot x16.{n}console: money give %player% %random_number%1000%"
+        - "broadcast: &a%player% &ewin iron_ingot x3 from luck ticket!{n}console: give %player% iron_ingot 3"
+        - "broadcast: &a%player% &ewin gold_ingot x3 from luck ticket!{n}console: give %player% gold_ingot 3"
+        - "broadcast: &a%player% &ewin $500 from luck ticket!{n}console: money give %player% 500"
 ```
-* **ticket** - The group name. 
+* **lucky_ticket** - The group name. 
 * **Normal** - The name of rarity group.
 * **Chance** - The proportion of this reward rarity group. It will sum all rarity group's chance and random choose one of them based on the proportion.
 * **Commands** - Random executed one of command in the list. More information: [Custom Command](https://github.com/momoservertw/LotteryPlus/wiki/Custom-Commands)
 
 ### Chance Group
-If player has special group chance, he can get the higher chance to get a rare reward.  
+If player is vip, he can get the higher chance to get rare rewards.  
 > Permission: lotteryplus.lottery.group.GROUP  
 ```
-random_head:
+lucky_head_ticket:
   Enable: false
-  Groups:
+  Rewards:
     online_players:
       Enable: true
       # Setting difference change for groups.
       # You have to set their "Priority" above.
       Chance:
-        default: 0.70
-        vip: 0.65
+        default: 0.9
+        vip: 0.7
       Commands:
-        - "console: give %player% minecraft:player_head{SkullOwner:\"%random_player%\"} 1"
+        - "message: &eYou win a random online player's head from luck head ticket{n}console: give %player% minecraft:player_head{SkullOwner:\"%random_player%\"} 1"
+    staff:
+      Enable: true
+      Chance:
+        default: 0.1
+        vip: 0.3
+      Commands:
+        - "broadcast: &a%player% &ewin \"Momo_Darkness\"'s head from luck head ticket!{n}console: give %player% minecraft:player_head{SkullOwner:\"Momo_Darkness\"} 1"
 ```
 * **Chance** - Setting difference change for groups. You have to set their "Priority" above.
-
-### Lucky Block
- Executing lottery when player break a lucky block. Currently "Custom-Skull" is supported through textures.  
-```
-
-lucky_block:
-  Enable: false
-  Settings:
-    Lucky-Block:
-      # Executing lottery when player break a skull with this textures.
-      Skull-Textures: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzlkMWVmNGMxNTNiZGU4YTdiMDhmOTJjMGM0Yjc5ZmRjMmZjYjU3ZjgzYTMxYTgyMjljNjJhYzc1ZjFmMGEzMSJ9fX0="
-  Groups:
-    Normal:
-      Enable: true
-      Chance: 0.8
-      Commands:
-        - "custom: awards, Normal award{n}console: give %player% IRON_INGOT 1;"
-```
-* **Settings**
-  * **Lucky-Block**
-    * **Skull-Textures** - Executing lottery when player break a skull with this textures. More skull(copy the Value): [Minecraft Heads](https://minecraft-heads.com/custom-heads)
 ***
