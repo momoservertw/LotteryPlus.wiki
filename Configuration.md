@@ -3,9 +3,9 @@
 - [Lottery](#Lottery)
 ***
 ```
-Config-Version: 1
+Config-Version: 5
 Debugging: false
-Check-Updates: true
+Check-Updates: false
 ```
 * **Config-Version** - The configuration version.
 * **Debugging** - To print the debug messages in console.
